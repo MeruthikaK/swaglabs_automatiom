@@ -1,0 +1,11 @@
+{
+  "valid_user": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "checkout_details": {
+    "first_name": "Meruthika",
+    "last_name": "K",
+    "zip_code": "600001"
+  }
+}
